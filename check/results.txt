@@ -1,0 +1,20 @@
+== 1. Lean: compile the file and print the axioms
+⚠ [18250/18252] Built SelectionExtension (10s)
+warning: SelectionExtension.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SelectionExtension.lean:1873:0: 'selectionsExtend_compact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelectionExtension.lean:1874:0: 'selectionsExtend_closed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelectionExtension.lean:1875:0: 'question_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelectionExtension.lean:1876:0: 'question_37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelectionExtension.lean:1877:0: 'question_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelectionExtension.lean:1878:0: 'question_39' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelectionExtension.lean:1879:0: 'question_40' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelectionExtension.lean:1880:0: 'question_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SelectionExtension.lean:1881:0: 'question_42' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18252] Ran SelectionExtension:irArts
+warning: SelectionExtension.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+== 2. Lean's own kernel again, reading the compiled file (leanchecker-paranoid)
+accepted
+== 3. nanoda, an independent kernel written in Rust, on the exported proof
+Checked 11851 declarations with no errors
+The statements as nanoda reads them are in check/nanoda_statements.txt

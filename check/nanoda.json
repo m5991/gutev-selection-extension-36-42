@@ -1,0 +1,15 @@
+{
+  "export_file_path": "check/export.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": ["IsSelection", "HasSelection", "finiteFamily", "closedFamily", "compactFamily", "finiteSets",
+    "SelectionsExtend", "IsScattered", "IsZeroSelection",
+    "selectionsExtend_compact_iff", "selectionsExtend_closed_iff",
+    "question_36", "question_37", "question_38", "question_39", "question_40", "question_41", "question_42"],
+  "pp_output_path": "check/nanoda_statements.txt",
+  "pp_to_stdout": false,
+  "print_success_message": true
+}
